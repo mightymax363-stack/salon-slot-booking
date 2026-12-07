@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Lumière · Online Salon &amp; Spa Booking</title>
+    <meta
+      name="description"
+      content="Book precision haircuts, dimensional coloring, nail care, and botanical facials online at Atelier Lumière Salon &amp; Studio."
+    />
+    <meta name="theme-color" content="#be123c" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <!-- __GOOGLE_VERIFICATION__ -->
+
+    <!-- Favicon & App Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph / WhatsApp & Social Link Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Atelier Lumière" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:title" content="Atelier Lumière · Online Salon &amp; Spa Booking" />
+    <meta
+      property="og:description"
+      content="Reserve hair styling, nail care, and botanical skin treatments with live specialist availability."
+    />
+    <meta property="og:image" content="__SITE_URL__/og-preview.png" />
+    <meta property="og:image:secure_url" content="__SITE_URL__/og-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Atelier Lumière Salon and Studio online booking preview" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Atelier Lumière · Online Salon &amp; Spa Booking" />
+    <meta
+      name="twitter:description"
+      content="Reserve hair styling, nail care, and botanical skin treatments with live specialist availability."
+    />
+    <meta name="twitter:image" content="__SITE_URL__/og-preview.png" />
+    <meta name="twitter:image:alt" content="Atelier Lumière Salon and Studio online booking preview" />
+
+    <!-- Client-side HTTPS redirect in production (paired with host-level 301 & HSTS) -->
+    <script>
+      (function () {
+        var h = window.location.hostname;
+        var isLocal = h === 'localhost' || h === '127.0.0.1' || h === '[::1]';
+        if (!isLocal && window.location.protocol === 'http:') {
+          window.location.replace('https://' + window.location.host + window.location.pathname + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-stone-50 text-stone-900 antialiased">
+    <div id="root"></div>
+    <!-- Hidden form blueprint for Netlify Forms static detection -->
+    <form name="contact" data-netlify="true" netlify-honeypot="contactFax" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="topic" />
+      <textarea name="message"></textarea>
+      <input type="text" name="contactFax" />
+    </form>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
